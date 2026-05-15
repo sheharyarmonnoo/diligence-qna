@@ -1,0 +1,20 @@
+{
+  "documents": [
+    {"doc_id": "D1", "title": "Customer concentration schedule",
+     "text": "Top 3 customers represent 38% of FY2025 revenue. Top 10 customers represent 62%. Largest single customer (BigCo) represents 17%. Contract terms with the top 10 average 27 months remaining and include auto-renewal clauses with 90-day opt-out windows."},
+    {"doc_id": "D2", "title": "Capital expenditure policy",
+     "text": "Capitalization threshold is $5,000. Maintenance capex has averaged 2.3% of revenue over the trailing 3 years. Growth capex for the new Phoenix facility is forecast at $14.2M across 2026 and 2027."},
+    {"doc_id": "D3", "title": "Credit agreement summary",
+     "text": "Senior secured facility totals $250M (TLA $50M, TLB $200M). All-in rate of SOFR + 425 bps. Maximum total leverage of 4.5x stepping down to 4.25x in 2027. Minimum DSCR of 1.25x tested quarterly."},
+    {"doc_id": "D4", "title": "Working capital policy",
+     "text": "DSO target is 42 days; trailing-12 average is 45 days. DPO target is 32 days. Inventory turns target is 8x; trailing-12 is 7.4x. Working capital adjustment in the sale agreement uses a 12-month average peg."},
+    {"doc_id": "D5", "title": "Quality of earnings adjustments",
+     "text": "Pro-forma adjustments to LTM EBITDA total $4.8M. Largest items: (a) $1.9M non-recurring legal fees related to settled litigation; (b) $1.2M founder compensation normalization; (c) $0.9M one-time ERP implementation."}
+  ],
+  "questions": [
+    {"qid": "Q1", "text": "What is the customer concentration?", "category": "commercial"},
+    {"qid": "Q2", "text": "Describe the credit facility and the key covenants.", "category": "financial"},
+    {"qid": "Q3", "text": "How is working capital being treated in the deal?", "category": "financial"},
+    {"qid": "Q4", "text": "What QoE adjustments are included in the LTM EBITDA bridge?", "category": "financial"}
+  ]
+}
