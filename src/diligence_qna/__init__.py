@@ -2,7 +2,7 @@
 
 from .agent import answer_question, offline_answer
 from .core import build_index, retrieve
-from .schema import Answer, Document, QALog, Question, Citation
+from .schema import Answer, Citation, Document, QALog, Question
 
 __version__ = "0.1.0"
 

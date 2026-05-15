@@ -46,7 +46,7 @@ def _idf(idx: Index, term: str) -> float:
 
 def _snippet(text: str, terms: set[str], window: int = 220) -> str:
     lower = text.lower()
-    best, best_pos = -1, 0
+    best, _best_pos = -1, 0
     for t in terms:
         i = lower.find(t)
         if i >= 0 and (best < 0 or i < best):
@@ -62,7 +62,7 @@ def retrieve(idx: Index, query: str, *, k: int = 3) -> list[tuple[Document, floa
     q = _tokens(query)
     if not q:
         return []
-    q_terms = set(q)
+    set(q)
     scores: list[tuple[int, float]] = []
     for i, tf in enumerate(idx.tf):
         s = sum(tf.get(t, 0) * _idf(idx, t) for t in q)
